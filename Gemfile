@@ -1,7 +1,7 @@
 source "https://rubygems.org"
 git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
-ruby "4.0.10"
+ruby "4.1.0"
 
 gem "activestorage-scaleway-service", "~> 1.1"
 gem "bootsnap", require: false
